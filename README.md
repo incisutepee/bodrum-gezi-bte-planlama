@@ -8,6 +8,7 @@ Proje Dersi Raporu
 
 PROJE ADI :GEZİ VE BÜTÇE PLANLAMA SİSTEMİ
 GITHUB REPO URL: 	https://github.com/isiktanis40-gif/bodrum-gezi-bte-planlama
+GITHUB REPO URL:    https://github.com/incisutepee/bodrum-gezi-bte-planlama
 ÖĞRENCİ BİLGİLERİ:
 1.	Öğrenci Numara - Adı Soyadı
 60250000054
